@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Story - SKIN1004</title>
+<link rel="stylesheet" href="../Css/global.css">
+<link rel="stylesheet" href="../Css/home.css">
+<link rel="stylesheet" href="../Css/about.css">
+<link rel="stylesheet" href="../Css/responsive.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+        <!-- navbar -->
+    <header class="wrapper-container">
+      <div class="navbar">
+        <a class="logoskin1004" href="../index.html" aria-label="SKIN1004 home">
+          <h3>SKIN1004</h3>
+          <small>THE UNTOUCHED NATURE</small>
+        </a>
+
+        <nav class="linkpage" id="linkpage" aria-label="Main navigation">
+          <ul class="list-link">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="viewallproduct.html">Shop</a></li>
+            <li><a href="About.html">About</a></li>
+            <li><a href="../index.html#feature-products">Featured</a></li>
+            <li><a href="../index.html#footer">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="icon-right">
+          <button type="button" class="navbar-icon" id="searchToggle" aria-label="Search products"><i class="fa-solid fa-magnifying-glass"></i></button>
+          <a class="navbar-icon" href="../index.html" aria-label="Wishlist"><i class="fa-regular fa-heart"></i></a>
+          <a class="navbar-icon" href="cheakout.html" aria-label="Shopping cart"><i class="fa-solid fa-cart-shopping"></i></a>
+        </div>
+ 
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <!-- search panel -->
+        <div class="search-panel" id="searchPanel">
+          <div class="search-box">
+            <input
+              type="text"
+              placeholder="Search our product"
+              id="searchInput"
+            />
+            <button id="searchClose" aria-label="Close search">
+              <i class="fa-solid fa-xmark"></i>
+            </button>
+           
+          </div>
+          <div class="resultsearch_container">
+            <div class="final_search" id="resultsearch"><p>Search products by name.</p></div>
+          </div>
+        </div>
+        <!-- finish search panel -->
+      </div>
+    </header>
+
+<div class="whole_page">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__text">
+      <span class="hero__label">Our Story</span>
+      <h1 class="hero__title">Skincare built on one<br>honest ingredient.</h1>
+      <p class="hero__desc">
+        SKIN1004 started with a simple question: what if a formula needed
+        nothing but Centella Asiatica, grown wild in Madagascar, to actually
+        work? Everything we make traces back to that wetland and that plant.
+      </p>
+    </div>
+    <div class="hero_img">
+      <img src="https://i.pinimg.com/1200x/b8/40/dd/b840ddd30f78921ea7527d6c17a061a1.jpg" alt="">
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- WHAT WE BELIEVE -->
+  <section class="believe">
+    <h2 class="believe__title">What we believe</h2>
+    <p class="believe__desc">
+      Fewer ingredients, sourced with care, formulated without shortcuts.
+      We'd rather leave something out than add it just because it's expected.
+    </p>
+
+    <div class="believe__cards">
+      <div class="card">
+        <svg viewBox="0 0 24 24"><path d="M12 3c3 4 7 8.5 7 12a7 7 0 0 1-14 0c0-3.5 4-8 7-12z"/></svg>
+        <h3 class="card__title">Sourced honestly</h3>
+        <p class="card__desc">Centella Asiatica harvested from untouched wetlands in Madagascar, not lab-replicated extracts.</p>
+      </div>
+
+      <div class="card">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8.5 12.5l2.2 2.2 4.8-5.2"/></svg>
+        <h3 class="card__title">Tested, not trendy</h3>
+        <p class="card__desc">Every formula is dermatologist-tested before it reaches a shelf, regardless of what's trending.</p>
+      </div>
+
+      <div class="card">
+        <svg viewBox="0 0 24 24"><path d="M12 3c4 2 7 3 7 3v6c0 5-3 8-7 9-4-1-7-4-7-9V6s3-1 7-3z"/></svg>
+        <h3 class="card__title">Gentle by design</h3>
+        <p class="card__desc">Low pH, fragrance-conscious, and built for sensitive skin first — everyone else benefits too.</p>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- STATS -->
+  <section class="stats">
+    <div class="stat">
+      <div class="stat__number">2016</div>
+      <div class="stat__label">Founded in Seoul</div>
+    </div>
+    <div class="stat">
+      <div class="stat__number">12M+</div>
+      <div class="stat__label">Bottles sold worldwide</div>
+    </div>
+    <div class="stat">
+      <div class="stat__number">30+</div>
+      <div class="stat__label">Countries stocked</div>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    © 2026 SKIN1004 — The Untouched Nature. All rights reserved.
+  </footer>
+
+</div>
+
+<script src="../Datastore/product.js"></script>
+<script src="../Js/search.js"></script>
+<script src="../Js/navbar.js"></script>
+</body>
+</html>

@@ -1,0 +1,497 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SKIN1004 - Centella Skincare</title>
+    <meta
+      name="description"
+      content="Gentle, effective skincare powered by Madagascar Centella Asiatica."
+    />
+    <!-- global.css first (reset + variables), then home.css -->
+    <link rel="stylesheet" href="Css/global.css" />
+    <link rel="stylesheet" href="Css/home.css" />
+    <link rel="stylesheet" href="Css/Furthurproduct.css">
+    <link rel="stylesheet" href="Css/card.css">
+    <link rel="stylesheet" href="Css/responsive.css">
+
+    <!-- Google Fonts (Inter) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- bs5 -->
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+    <!-- Font Awesome 6 -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="icon" type="image/png" href="https://wimg.mk.co.kr/news/cms/202411/01/news-p.v1.20241101.683ea9001d4c4f4684d592d4f425a3df_P1.jpg">
+  </head>
+  <body>
+    <!-- navbar -->
+    <header class="wrapper-container">
+      <div style="cursor: pointer;" class="navbar">
+        <div class="logoskin1004">
+          <h3>SKIN1004</h3>
+          <small>THE UNTOUCHED NATURE</small>
+        </div>
+
+        <div class="linkpage" id="linkpage">
+          <ul class="list-link">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="Page/viewallproduct.html">Shop</a></li>
+            <li><a href="Page/About.html">About</a></li>
+            <li><a href="#feature-products">Featured</a></li>
+            <li><a href="#footer">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="icon-right">
+          <div>
+            <i id="searchToggle" class="fa-solid fa-magnifying-glass"></i>
+          </div>
+          <div><i id="FavoriteToggle" class="fa-regular fa-heart"></i></div>
+          <div><i id="cartToggle" class="fa-solid fa-cart-shopping"></i></div>
+        </div>
+ 
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <!-- search panel -->
+        <div class="search-panel" id="searchPanel">
+          <div class="search-box">
+            <input
+              type="text"
+              placeholder="Search our product"
+              id="searchInput"
+            />
+            <button id="searchClose" aria-label="Close search">
+              <i class="fa-solid fa-xmark"></i>
+            </button>
+           
+          </div>
+          <div class="resultsearch_container">
+            <div class="final_search" id="resultsearch">
+              <p class="mt-4 font-monospace">Product not found.</p>
+            </div>
+            
+
+          </div>
+        </div>
+        <!-- finish search panel -->
+      </div>
+    </header>
+
+    <!-- wishlist overlay + panel (slides from right to left) -->
+    <div class="wishlist-overlay" id="wishlistOverlay"></div>
+    <aside class="wishlist-panel" id="wishlistPanel" aria-label="Wishlist">
+      <div class="wishlist-header">
+        <h4>My Wishlist <span id="wishlistCount">(0)</span></h4>
+        <button id="wishlistClose" aria-label="Close wishlist">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <div class="wishlist-body" id="wishlistBody">
+        <!-- store product when click icon heart -->
+      </div>
+
+      <div class="wishlist-footer">
+        <button class="wishlist-btn" id="wishlistContinue">Add to bag</button>
+      </div>
+    </aside>
+
+    <!-- cart panel when add cart -->
+       <div class="cart">
+        <div class="headercartpanel">
+          <div>
+            <h2 class="cart-title">Your Product</h2>
+            <i id="cart-close" class="cart_closeforpanel fa-solid fa-xmark"></i>
+          </div>
+          
+        </div>
+      
+      <div class="cart-container">
+        <!-- <div class="cart-box">
+          <img
+            src="/Asset/imgproduct/Toner/2.Probio-Cica Essence Toner.jpg"
+            alt=""
+            class="cart-img"
+          />
+          <div class="cart-detail">
+            <h2 class="cart-product-title">Probio-Cica</h2>
+          <span class="cart-price">$100</span>
+          <div class="cardqty">
+            <button id="decrement">-</button>
+            <span class="number">1</span>
+            <button id="increment">+</button>
+        
+          </div>
+          </div>
+           <i class="fa-solid fa-trash cart-remove"></i>
+        </div> -->
+      </div>
+      <div class="total">
+        <div class="total-title">Total Product</div>
+        <div class="total-price">$0</div>
+      </div>
+      <div class="btn-inwishlist">
+        <a href="Page/cheakout.html">Check Out</a>
+        <a href="Page/cheakout.html">Buy Now</a>
+      
+      </div>
+      
+    </div>
+     <!--  Cart panel (add to cart) -->
+    <!-- hero section -->
+    <div class="centellaandpic">
+      <div class="centella_asiatica">
+        <p>Centella Asiatica . Form Madagascar</p>
+        <h1>Skin that breathes, <br />nature that heals.</h1>
+        <p class="gentle">
+          Gentle, effective formulas built around one <br />
+          ingredient we trust completely-grown wild, <br />
+          used whole.
+        </p>
+        <a href="#"><button class="shoptherangebtn">Shop the Range</button></a>
+      </div>
+      <div class="pic_centella">
+        <img
+          src="https://glowid.no/cdn/shop/files/8809913830528-3.jpg?v=1780405216&width=2000"
+        />
+      </div>
+    </div>
+    <div class="icons4">
+      <div class="icon_text">
+        <i class="fa-solid fa-droplet"></i>
+        <div class="text_block">
+          <h3>100% Authentic</h3>
+          <p>Original formulas from Korea</p>
+        </div>
+      </div>
+      <div class="icon_text">
+        <i class="fa-solid fa-car-side"></i>
+        <div class="text_block">
+          <h3>Fast Delivery</h3>
+          <p>2-5 days across Cambodia</p>
+        </div>
+      </div>
+      <div class="icon_text">
+        <i class="fa-solid fa-shield"></i>
+        <div class="text_block">
+          <h3>Secure Payment</h3>
+          <p>Safe & trusted checkout</p>
+        </div>
+      </div>
+      <div class="icon_text">
+        <i class="fa-solid fa-headset"></i>
+        <div class="text_block">
+          <h3>Customer Support</h3>
+          <p>We're here to help</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- shop by category -->
+    <div class="shop-category">
+      <div class="shop-category__header">
+        <h2 class="shop-category__title">Shop by Category</h2>
+      </div>
+
+      <div class="shop-category__list">
+        <a href="Page/viewallproduct.html?category=Toner" class="category-item">
+          <div class="category-item__circle">
+            <img src="https://i.pinimg.com/736x/32/d2/d1/32d2d192f2195d7739d5ced3b397f203.jpg" alt="Tonerimg" />
+          </div>
+          <span class="category-item__label">Toner</span>
+        </a>
+
+        <a href="Page/viewallproduct.html?category=Serum" class="category-item">
+          <div class="category-item__circle">
+            <img src="https://i.pinimg.com/736x/9b/a9/24/9ba924f1350ce914d7bff0b6839e4ec6.jpg" alt="Serum" />
+          </div>
+          <span class="category-item__label">Serum</span>
+        </a>
+
+        <a href="Page/viewallproduct.html?category=Moisturizer" class="category-item">
+          <div class="category-item__circle">
+            <img  src="https://i.pinimg.com/1200x/21/61/0a/21610ae701f7bf5e0f5f25b503348e83.jpg" alt="" />
+          </div>
+          <span class="category-item__label">Essence</span>
+        </a>
+
+        <a href="Page/viewallproduct.html?category=Sunscreen" class="category-item">
+          <div class="category-item__circle">
+            <img src="https://i.pinimg.com/736x/68/6f/d6/686fd607612f0d44b9d2fc1b798b2572.jpg" alt="Monzarizer" />
+          </div>
+          <span class="category-item__label">Moisturizer</span>
+        </a>
+
+        <a href="Page/viewallproduct.html?category=Foam" class="category-item">
+          <div class="category-item__circle">
+            <img src="https://i.pinimg.com/736x/0c/16/39/0c1639acddfae08aa93b20d207f869ee.jpg" alt="sumcream" />
+          </div>
+          <span class="category-item__label">Sunscreen</span>
+        </a>
+
+        <a href="#" class="category-item">
+          <div class="category-item__circle">
+            <img src="https://i.pinimg.com/1200x/22/0f/46/220f46ecf28946618ee7598706710f0e.jpg" alt="" />
+          </div>
+          <span class="category-item__label">Cleansing</span>
+        </a>
+
+        <a href="#" class="category-item">
+          <div class="category-item__circle">
+            <img src="https://i.pinimg.com/1200x/f1/25/1f/f1251fe56a122c57932b20922f1e5e28.jpg" alt="" />
+          </div>
+          <span class="category-item__label">Mask</span>
+        </a>
+
+      </div>
+    </div>
+</div>
+</div>
+
+<!-- Futhure product -->
+<div class="feature_header" id="feature-products">
+  <div class="headertitle">
+    <h3>Feathure Product</h3>
+    <a href="Page/viewallproduct.html">View All</a>
+  </div>
+</div>
+<!-- container_product -->
+<div class="cartcontainer">
+  <!-- card1 Toner -->
+  <div class="card_body">
+    <div id="tonerfeaturedata" class="">
+          <div class="productimg">
+        <span class="card-badge">New</span>
+        <img src="https://i.pinimg.com/736x/c5/3f/41/c53f4185a558878aee7ad46e51395571.jpg" alt="Centella Ampoule">
+      </div>
+      <div class="cardinformation">
+        <p class="card-category">Serum</p>
+        <h5 class="card-title">Centella Ampoule <i class="fa-regular fa-heart heart" id="wishlistheart"></i> </h5>
+        <div class="card-rating">
+          <span class="stars">★★★★☆</span>
+          <span class="rating-count">(98)</span>
+        </div>
+        <div class="card-price">
+          <span class="price-now">$24.00</span>
+          <span class="price-old">$28.00</span>
+        </div>
+        <button class="btn-add-cart">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+  <!-- Serum -->
+  <div class="card_body">
+    <div id="serumfearturedata" class="">
+      <div class="productimg">
+        <span class="card-badge">New</span>
+        <img src="https://i.pinimg.com/736x/c5/3f/41/c53f4185a558878aee7ad46e51395571.jpg" alt="Centella Ampoule">
+      </div>
+      <div class="cardinformation">
+        <p class="card-category">Serum</p>
+        <h5 class="card-title">Centella Ampoule <i class="fa-regular fa-heart heart" id="wishlistheart"></i></h5>
+        <div class="card-rating">
+          <span class="stars">★★★★☆</span>
+          <span class="rating-count">(98)</span>
+        </div>
+        <div class="card-price">
+          <span class="price-now">$24.00</span>
+          <span class="price-old">$28.00</span>
+        </div>
+        <button class="btn-add-cart">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+  <!-- monsterizer -->
+  <div class="card_body">
+    <div id="monsterizefeaturedata" class="">
+      <div class="productimg">
+        <img src="https://i.pinimg.com/736x/94/b5/2e/94b52ecf07083aa29ad16d4a7eb01263.jpg" alt="Centella Soothing Cream">
+      </div>
+      <div class="cardinformation">
+        <p class="card-category"></p>
+        <h5 class="card-title">Centella Soothing Cream <i class="fa-regular fa-heart heart" id="wishlistheart"></i></h5>
+        <div class="card-rating">
+          <span class="stars">★★★★☆</span>
+          <span class="rating-count">(76)</span>
+        </div>
+        <div class="card-price">
+          <span class="price-now">$20.00</span>
+          <span class="price-old">$24.00</span>
+        </div>
+        <button class="btn-add-cart">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+  <!-- suncream -->
+  <div class="card_body">
+    <div id="suncreamfeatureproduct" class="">
+      <div class="productimg">
+        <img src="https://i.pinimg.com/736x/8e/d0/a2/8ed0a2e044144456606f4a887187e403.jpg" alt="Centella Cream">
+      </div>
+      <div class="cardinformation">
+        <p class="card-category">Cream</p>
+        <h5 class="card-title">Centella Cream <i class="fa-regular fa-heart heart" id="wishlistheart"></i></h5>
+        <div class="card-rating">
+          <span class="stars">★★★★☆</span>
+          <span class="rating-count">(65)</span>
+        </div>
+        <div class="card-price">
+          <span class="price-now">$20.00</span>
+          <span class="price-old">$26.00</span>
+        </div>
+        <button class="btn-add-cart">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="card_body">
+    <div id="faomfeatureproduct" class="">
+      <div class="productimg">
+        <img src="https://i.pinimg.com/736x/db/e4/9f/dbe49fd9fc20e4e26c3ef2a6e3167b42.jpg" alt="Centella Air-Fit Suncream">
+      </div>
+      <div class="cardinformation">
+        <p class="card-category">Sunscreen</p>
+        <h5 class="card-title">Centella Air-Fit Suncream <i class="fa-regular fa-heart heart" id="wishlistheart"></i></h5>
+        <div class="card-rating">
+          <span class="stars">★★★★☆</span>
+          <span class="rating-count">(112)</span>
+        </div>
+        <div class="card-price">
+          <span class="price-now">$16.00</span>
+          <span class="price-old">$20.00</span>
+        </div>
+        <button class="btn-add-cart">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+  <!-- mask -->
+  <div class="card_body">
+    <div id="maskfeatureproduct" class="">
+      <div class="productimg">
+        <span class="card-badge">Sale</span>
+        <img src="https://i.pinimg.com/1200x/2a/58/a7/2a58a7ece9990247f8b894b2c1523429.jpg" alt="SKIN1004 Special Set">
+      </div>
+      <div class="cardinformation">
+        <p class="card-category">Set</p>
+        <h5 class="card-title">SKIN1004 Special Set (6pcs) <i class="fa-regular fa-heart heart" id="wishlistheart"></i></h5>
+        <div class="card-rating">
+          <span class="stars">★★★★★</span>
+          <span class="rating-count">(43)</span>
+        </div>
+        <div class="card-price">
+          <span class="price-now">$68.00</span>
+          <span class="price-old">$85.00</span>
+        </div>
+        <button class="btn-add-cart">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+
+</div>
+<!-- footer -->
+ <!-- footer -->
+<footer class="site-footer" id="footer">
+  <div class="footer-top">
+
+    <div class="footer-col footer-brand">
+      <h3>SKIN1004</h3>
+      <small>THE UNTOUCHED NATURE</small>
+      <p class="footer-desc">
+        Gentle, effective skincare built around Centella Asiatica —
+        grown wild in Madagascar, used whole.
+      </p>
+      <div class="footer-social">
+        <a href="https://www.facebook.com/profile.php?id=61592552553026&mibextid=wwXIfr&mibextid=wwXIfr"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h5>Shop</h5>
+      <ul>
+        <li><a href="Page/viewallproduct.html?category=Toner">Toner</a></li>
+        <li><a href="Page/viewallproduct.html?category=Serum">Serum</a></li>
+        <li><a href="Page/viewallproduct.html?category=Moisturizer">Moisturizer</a></li>
+        <li><a href="Page/viewallproduct.html?category=Sunscreen">Sunscreen</a></li>
+        <li><a href="Page/viewallproduct.html">Best Sellers</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h5>Support</h5>
+      <ul>
+        <li><a href="mailto:hello@skin1004.example">Contact Us</a></li>
+        <li><a href="#">Shipping & Delivery</a></li>
+        <li><a href="#">Returns & Refunds</a></li>
+        <li><a href="#">FAQ</a></li>
+        <li><a href="#">Track Order</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h5>Company</h5>
+      <ul>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms of Service</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col footer-newsletter">
+      <h5>Stay in the loop</h5>
+      <p>Get skincare tips and new arrivals in your inbox.</p>
+      <form class="newsletter-form">
+        <input type="email" placeholder="Your email" required>
+        <button type="submit"><i class="fa-solid fa-arrow-right"></i></button>
+      </form>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2026 SKIN1004. All rights reserved.</p>
+    <div class="footer-payments">
+      <i  class="fa-brands fa-cc-visa"></i>
+      <i class="fa-brands fa-cc-mastercard"></i>
+      <i class="fa-brands fa-cc-paypal"></i> 
+    </div>
+  </div>
+</footer>
+
+
+<script src="Datastore/product.js" defer></script>
+<script src="Js/search.js" defer></script>
+<script src="Js/wishlist.js" defer></script>
+<script src="Js/detail.js" defer></script>
+<script src="Js/navbar.js" defer></script>
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    document.querySelector(".newsletter-form")?.addEventListener("submit", (event) => {
+      event.preventDefault();
+      const input = event.currentTarget.querySelector("input");
+      event.currentTarget.querySelector("button").innerHTML =
+        '<i class="fa-solid fa-check"></i>';
+      input.value = "";
+      input.placeholder = "Thank you for subscribing!";
+    });
+  });
+</script>
+  </body>
+</html>
+
